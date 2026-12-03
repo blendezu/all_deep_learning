@@ -140,6 +140,10 @@ cython_debug/
 # data
 **/data/
 **/Data/
+Y_quick_test
+
+
+
 02_CNNs/02_AlexNet/Data
 02_CNNs/02_AlexNet/wandb
 
